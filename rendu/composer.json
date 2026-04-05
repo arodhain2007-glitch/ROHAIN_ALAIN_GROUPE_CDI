@@ -1,0 +1,12 @@
+    {
+    "name": "fakerphp/faker",
+    "autoload": {
+        "psr-4": {
+            "Fakerphp\\Faker\\": "src/"
+        }
+    },
+    "require": {
+        "guzzlehttp/guzzle": "^7.10"
+    }
+    
+}

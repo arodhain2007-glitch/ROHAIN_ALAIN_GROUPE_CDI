@@ -1,0 +1,18 @@
+Application prise pour l'exemple = le site d'Amazon
+
+Le Frontend :
+-La barre de recherche en haut de la page.
+-Les images et les descriptions des produits.
+-Le bouton orange "Ajouter au panier".
+-Les animations (par exemple, le carrousel d'images qui défile en haut de la page d'accueil).
+
+Le Backend :
+
+-Traitement des données : Quand une requête est faite dans la barre de recherche. 
+-Gestion des utilisateurs : Vérification du mot de passe quand tu te connectes, ou l'enregistrement de l'adresse de livraison.
+-Gestion des stocks : Vérifie dans la base de donné si l'élément est toujours disponible ou victime de son succès.
+-Paiement : La communication sécurisée avec la banque lors de l'achat.
+
+
+
+Pour l'API à intégrer je l'ai intégré dans mon site dans la page ma collection, dans les fichiers collections.html api.php.
